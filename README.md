@@ -65,10 +65,3 @@ python app.py
 
 Contributions welcome. Please open issues for bugs and feature requests. If you add modules or change dataset formats, update `data.yaml` and provide a short note in the README.
 
-## License
-
-Add a license file if you plan to share publicly (e.g., MIT). This repo currently doesn't include an explicit license.
-
----
-
-If you'd like, I can: add a CI workflow for training/tests, implement a data-splitting helper script, or push this repository to `https://github.com/OtienoOdu/traffic_incident` (you'll need to provide credentials or run git push locally).
